@@ -1,6 +1,6 @@
 // React-router 6 accepts `*` only after a `/`, a param only at the start of a segment, and the caller appends `/*`
 export const toCompatPath = path => {
-    if (typeof path !== 'string' || /[()+]|\*.|[^/]:/.test(path) || /:\w+\*$/.test(path)) {
+    if (typeof path !== 'string' || /[()+]|\*.|[^/]:|:\w+\*$/.test(path)) {
         return null;
     }
 
